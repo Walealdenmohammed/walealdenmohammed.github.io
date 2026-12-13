@@ -1,0 +1,39 @@
+window.SITE_DATA = {
+  "name": {"ar": "والي الدين محمد عبدالواحد سليمان", "en": "Walealden Mohammed Abdelwahid Suliman"},
+  "title": {"ar": "محاسب", "en": "Accountant"},
+  "location": {"ar": "المملكة العربية السعودية", "en": "Saudi Arabia"},
+  "email": "walealden.mohamed@gmail.com",
+  "phone": "+966509099306",
+  "linkedin": "linkedin.com/in/walealden-mohammed",
+  "photo": "profile.jpg",
+  "cv": "cv.pdf",
+  "summary": [
+    {"ar": "متخصص في المحاسبة والمالية | المحاسبة وأنظمة تخطيط الموارد (ERP)", "en": "Accounting & Finance Professional | Accounting & ERP Systems"},
+    {"ar": "متخصص في المحاسبة والمالية، حاصل على بكالوريوس في المحاسبة والتمويل، ولدي خبرة عملية في المحاسبة المالية والإدارة.", "en": "I am an Accounting and Finance professional with a Bachelor’s degree in Accounting and Finance and practical experience in financial accounting and administration."},
+    {"ar": "تشمل خبرتي القيود المحاسبية اليومية، ومسك الدفاتر، والتقارير المالية، وإدارة المخزون، وتسوية البنك والنقدية، ومتابعة المبيعات والمصروفات، وإعداد التقارير المالية الشهرية والسنوية.", "en": "My experience includes daily accounting entries, bookkeeping, financial reporting, inventory management, bank and cash reconciliation, sales and expense tracking, and preparation of monthly and annual financial reports."},
+    {"ar": "لدي تدريب عملي على Microsoft Excel المتقدم وQuickBooks وPeachtree Accounting، مع معرفة بالأنظمة المحاسبية المحوسبة وأنظمة ERP.", "en": "I have practical training in Advanced Microsoft Excel, QuickBooks, and Peachtree Accounting, along with knowledge of computerized accounting and ERP systems."},
+    {"ar": "أسعى إلى تطوير مهاراتي في المحاسبة والتحليل المالي، وتحسين العمليات التجارية عبر التقنية، وبناء مسيرة مهنية في المحاسبة والتقارير المالية وأنظمة ERP.", "en": "I am passionate about developing my accounting and financial analysis skills, improving business processes through technology, and building a career in Accounting, Financial Reporting, and ERP Systems."}
+  ],
+  "skills": [
+    {"ar": "المحاسبة", "en": "Accounting"}, {"ar": "التقارير المالية", "en": "Financial Reporting"}, {"ar": "مسك الدفاتر", "en": "Bookkeeping"},
+    {"ar": "Excel المتقدم", "en": "Advanced Excel"}, {"ar": "QuickBooks", "en": "QuickBooks"}, {"ar": "Peachtree", "en": "Peachtree"},
+    {"ar": "أنظمة ERP", "en": "ERP Systems"}, {"ar": "إدارة المخزون", "en": "Inventory Management"}, {"ar": "تحليل البيانات المالية", "en": "Financial Data Analysis"},
+    {"ar": "الرواتب والامتثال الضريبي", "en": "Payroll & Tax Compliance"}, {"ar": "الموازنات والتحليل المالي", "en": "Budgeting & Financial Analysis"}, {"ar": "التواصل والعمل الجماعي", "en": "Communication & Team Collaboration"}
+  ],
+  "experience": [
+    {"period": {"ar": "2021 – 04/2023", "en": "2021 – 04/2023"}, "place": {"ar": "السودان", "en": "Sudan"}, "org": {"ar": "Bait-Alkaram Co. Ltd", "en": "Bait-Alkaram Co. Ltd"}, "role": {"ar": "محاسب مالي", "en": "Financial Accountant"},
+     "points": [{"ar": "إعداد القوائم المالية وتحليلها.", "en": "Prepare and analyze financial statements."}, {"ar": "ضمان الامتثال لقوانين الضرائب المحلية وإدارة الرواتب.", "en": "Ensure compliance with local tax laws and manage payroll."}, {"ar": "دعم عمليات إعداد الموازنات والتخطيط المالي.", "en": "Support budgeting and financial planning processes."}]},
+    {"period": {"ar": "2020 – 2021", "en": "2020 – 2021"}, "place": {"ar": "السودان", "en": "Sudan"}, "org": {"ar": "Arcad Food Industries", "en": "Arcad Food Industries"}, "role": {"ar": "محاسب مالي", "en": "Financial Accountant"},
+     "points": [{"ar": "مسؤول عن تسجيل ومراجعة المعاملات المالية اليومية، ومتابعة المبيعات والمصروفات والمخزون، وإعداد التقارير المالية الدورية. اكتسبت خبرة عملية في المحاسبة ومراقبة المخزون والعمليات المالية المتعلقة بالتصنيع، مع تركيز كبير على الدقة وتنظيم السجلات المالية.", "en": "Responsible for recording and reviewing daily financial transactions, monitoring sales, expenses, and inventory, and preparing periodic financial reports. Gained practical experience in accounting, inventory control, and financial operations related to manufacturing activities, with a strong focus on accuracy and organized financial records."}]}
+  ],
+  "education": [
+    {"period": {"ar": "02/2026 – 03/2026", "en": "02/2026 – 03/2026"}, "title": {"ar": "دورة تدريبية (عبر الإنترنت)", "en": "Training course (Online)"}, "org": {"ar": "Corporate Finance Institute® (CFI)", "en": "Corporate Finance Institute® (CFI)"}, "desc": {"ar": "أكملت دورة أساسيات المحاسبة من CFI، وكوّنت فهمًا راسخًا للمبادئ المحاسبية الأساسية والقوائم المالية والمعاملات المحاسبية والدورة المحاسبية والتحليل المالي الأساسي.", "en": "Completed the Accounting Fundamentals course by Corporate Finance Institute (CFI), developing a solid understanding of core accounting principles, financial statements, accounting transactions, the accounting cycle, and basic financial analysis."}},
+    {"period": {"ar": "10/2022 – 11/2022", "en": "10/2022 – 11/2022"}, "title": {"ar": "شهادة (عبر الإنترنت)", "en": "Certificate (Online)"}, "org": {"ar": "Coursera Project Network", "en": "Coursera Project Network"}, "desc": {"ar": "تدريب عملي على تحليل تقارير Form 10-K والقوائم المالية والإفصاحات المؤسسية والمعلومات المالية الرئيسية لأغراض التحليل المالي.", "en": "Practical training in analyzing Form 10-K reports, financial statements, corporate disclosures, and key financial information for financial analysis."}},
+    {"period": {"ar": "2020", "en": "2020"}, "title": {"ar": "دبلوم المحاسبة الإلكترونية", "en": "Diploma in Electronic Accounting"}, "org": {"ar": "أكاديمية سوداتل للاتصالات (SUDACAD)", "en": "Sudatel Telecom Academy (SUDACAD)"}, "desc": {"ar": "", "en": ""}},
+    {"period": {"ar": "2020", "en": "2020"}, "title": {"ar": "بكالوريوس المحاسبة والتمويل", "en": "Bachelor’s Degree in Accounting & Finance"}, "org": {"ar": "أكاديمية السودان للعلوم المصرفية والمالية", "en": "Sudan Academy for Banking and Financial Sciences"}, "desc": {"ar": "", "en": ""}}
+  ],
+  "languages": [
+    {"name": {"ar": "العربية", "en": "Arabic"}, "level": {"ar": "اللغة الأم", "en": "Native"}},
+    {"name": {"ar": "الإنجليزية", "en": "English"}, "level": {"ar": "متوسط", "en": "Intermediate"}}
+  ]
+};
