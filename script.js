@@ -1,40 +1,35 @@
-const L={ar:{about:'نبذة',exp:'الخبرات المهنية',edu:'التعليم والدورات',skills:'المهارات',lang:'اللغات',contact:'تواصل',cv:'تحميل السيرة الذاتية',refs:'المراجع متاحة عند الطلب',sw:'English',n:['نبذة','الخبرات','التعليم','المهارات','تواصل']},
-en:{about:'About',exp:'Professional Experience',edu:'Education & Courses',skills:'Skills',lang:'Languages',contact:'Contact',cv:'Download CV',refs:'References available upon request',sw:'العربية',n:['About','Experience','Education','Skills','Contact']}};
-let D=window.SITE_DATA,lg='ar';
-try{const s=localStorage.getItem('site_data');if(s)D=JSON.parse(s);lg=localStorage.getItem('lg')||'ar';const th=localStorage.getItem('th');if(th)document.documentElement.dataset.theme=th}catch(e){}
-const t=o=>o&&typeof o=='object'?(o[lg]||o.en||''):(o||'');
-const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const I={user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>',job:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',pin:'<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 8v.01M12 17v-6M12 13c0-3 5-3 5 0v4"/>',dl:'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',chart:'<path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.5 5-1.5 5 0s-5 1.5-5 3 5 1.5 5 0"/>',doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>'};
-const ic=n=>`<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
-let seen=false;
-function obs(){const els=document.querySelectorAll('.rv');if(seen||!('IntersectionObserver' in window)){els.forEach(x=>x.classList.add('in'));return}seen=true;
-const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.12});els.forEach(x=>o.observe(x))}
-const lv=x=>/native|الأم/i.test(t(x))?100:/inter|متوسط/i.test(t(x))?60:80;
-function render(){
-  const l=L[lg];document.documentElement.lang=lg;document.documentElement.dir=lg=='ar'?'rtl':'ltr';
-  document.title=t(D.name)+' | '+t(D.title);
-  document.getElementById('brand').textContent=t(D.name).split(' ').slice(0,2).join(' ');
-  document.getElementById('lg').innerHTML=ic('globe')+' '+l.sw;
-  const ids=['about','exp','edu','skills','contact'];document.getElementById('nav').innerHTML=ids.map((k,i)=>`<a href="#${k}">${l.n[i]}</a>`).join('');
-  const sec=(id,h,ico,b)=>b?`<section class="sec rv" id="${id}"><h2><span class="hi">${ic(ico)}</span>${h}</h2>${b}</section>`:'';
-  const tl=(a,f,ico)=>`<div class="tl">${a.map((x,i)=>`<article class="it rv" style="--d:${i*.1}s"><span class="dot">${ic(ico)}</span><div class="card"><span class="pd">${e(t(x.period))}${t(x.place)?' · '+e(t(x.place)):''}</span><h3>${e(t(x.org))}</h3><p class="sb">${e(t(x[f]))}</p>${x.points?`<ul>${x.points.map(p=>`<li>${e(t(p))}</li>`).join('')}</ul>`:''}${x.desc&&t(x.desc)?`<p>${e(t(x.desc))}</p>`:''}</div></article>`).join('')}</div>`;
-  const edu=D.education.map(x=>({...x,role:x.title}));
-  const ct=[[D.email,'mail','mailto:'+D.email],[D.phone,'phone','tel:'+D.phone],[D.linkedin,'in','https://'+D.linkedin]].filter(x=>x[0]);
-  document.getElementById('app').innerHTML=`
-  <section class="hero"><div class="bl b1"></div><div class="bl b2"></div><span class="fl f1">${ic('chart')}</span><span class="fl f2">${ic('calc')}</span><span class="fl f3">${ic('coin')}</span>
-  <div class="wrap hg"><div class="ph rv"><img src="${e(D.photo)}" alt="${e(t(D.name))}"></div><div><h1 class="rv" style="--d:.1s">${e(t(D.name))}</h1><p class="tt rv" style="--d:.2s">${e(t(D.title))}</p>
-  <div class="qi rv" style="--d:.3s"><span>${ic('pin')}${e(t(D.location))}</span></div>
-  <div class="ac rv" style="--d:.4s"><a class="btn" href="#contact">${ic('mail')}${l.contact}</a>${D.cv?`<a class="btn o" href="${e(D.cv)}" download>${ic('dl')}${l.cv}</a>`:''}</div></div></div></section>
-  <div class="wrap">
-  ${sec('about',l.n[0],'user',D.summary.map((p,i)=>`<p class="${i?'':'lead'}">${e(t(p))}</p>`).join(''))}
-  ${sec('exp',l.exp,'job',tl(D.experience,'role','job'))}${sec('edu',l.edu,'cap',tl(edu,'role','cap'))}
-  ${sec('skills',l.skills,'bolt',`<div class="ch">${D.skills.map((s,i)=>`<span class="rv" style="--h:${(i*47+150)%360};--d:${i*.05}s">${ic('bolt')}${e(t(s))}</span>`).join('')}</div>`)}
-  ${sec('lang',l.lang,'globe',D.languages.map(s=>`<div class="lb rv" style="--w:${lv(s.level)}%"><div><b>${e(t(s.name))}</b><span>${e(t(s.level))}</span></div><i></i></div>`).join(''))}
-  ${sec('contact',l.contact,'mail',`<div class="cg">${ct.map(c=>`<a class="cc rv" href="${e(c[2])}" ${c[1]=='in'?'target="_blank" rel="noopener"':''}>${ic(c[1])}<span dir="ltr">${e(c[0])}</span></a>`).join('')}</div><p class="mu">${l.refs}</p>`)}
-  </div>`;
-  document.getElementById('ft').textContent='© '+new Date().getFullYear()+' '+t(D.name);obs();
-}
-document.getElementById('lg').onclick=()=>{lg=lg=='ar'?'en':'ar';try{localStorage.setItem('lg',lg)}catch(x){}render()};
-document.getElementById('th').onclick=()=>{const r=document.documentElement,d=(r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))=='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('th',d)}catch(x){}};
-addEventListener('scroll',()=>document.querySelector('.bar').classList.toggle('sc',scrollY>20),{passive:true});
-render();
+(() => {
+  const copy = {
+    ar: {nav:['الرئيسية','نبذة عني','الخبرات','التعليم','المهارات','تواصل'],eyebrow:'الموقع الشخصي والسيرة المهنية',about:'نبذة عني',exp:'الخبرات المهنية',edu:'التعليم والشهادات',skills:'المهارات واللغات',contact:'لنتواصل',aboutKicker:'تعرف عليّ',expKicker:'المسار المهني',eduKicker:'التعلم والتطوير',skillsKicker:'مجالات المعرفة',contactKicker:'معلومات التواصل',aboutAside:'محاسب مهتم بالدقة المالية وتطوير العمليات باستخدام التقنية.',aboutTag:'المحاسبة • المالية • أنظمة ERP',download:'تحميل السيرة الذاتية',contactBtn:'تواصل معي',location:'الموقع',refs:'المراجع متاحة عند الطلب',top:'أعلى الصفحة',native:'اللغة الأم',intermediate:'متوسط',online:'عبر الإنترنت'},
+    en: {nav:['Home','About','Experience','Education','Skills','Contact'],eyebrow:'PERSONAL WEBSITE & PROFESSIONAL PROFILE',about:'About Me',exp:'Professional Experience',edu:'Education & Certificates',skills:'Skills & Languages',contact:"Let's Connect",aboutKicker:'A LITTLE ABOUT ME',expKicker:'CAREER JOURNEY',eduKicker:'LEARNING & DEVELOPMENT',skillsKicker:'AREAS OF EXPERTISE',contactKicker:'GET IN TOUCH',aboutAside:'An accounting professional focused on financial accuracy and improving business processes through technology.',aboutTag:'Accounting • Finance • ERP Systems',download:'Download CV',contactBtn:'Contact me',location:'Location',refs:'References available upon request',top:'Back to top',native:'Native',intermediate:'Intermediate',online:'Online'}
+  };
+  let D=window.SITE_DATA, lang='ar';
+  try { const saved=localStorage.getItem('site_data'); if(saved) D=JSON.parse(saved); lang=localStorage.getItem('lg')||'ar'; const theme=localStorage.getItem('th'); if(theme) document.documentElement.dataset.theme=theme; } catch(e) {}
+  const $=s=>document.querySelector(s), txt=v=>v&&typeof v==='object'?(v[lang]||v.en||''):(v||'');
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const icon=(name)=>({pin:'⌖',mail:'✉',phone:'☎',linkedin:'in',download:'↓',arrow:'↗'}[name]||'•');
+  function render(){
+    const c=copy[lang]; document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+    document.title=`${txt(D.name)} | ${txt(D.title)}`; $('#brand').textContent=txt(D.name).split(' ').slice(0,2).join(' ');$('#lg').textContent=lang==='ar'?'English':'العربية';$('#top-label').textContent=c.top;
+    const ids=['home','about','experience','education','skills','contact'];$('#nav').innerHTML=ids.map((id,i)=>`<a href="#${id}">${c.nav[i]}</a>`).join('');
+    const summary=(D.summary||[]).map(txt).filter(Boolean);const intro=summary[0]||txt(D.title);const paragraphs=summary.slice(1);
+    const experience=(D.experience||[]).map(x=>`<article class="experience-card reveal"><div class="date-block"><b>${esc(txt(x.period))}</b>${esc(txt(x.place))}</div><div class="entry"><h3>${esc(txt(x.org))}</h3><div class="role">${esc(txt(x.role))}</div>${x.points?.length?`<ul>${x.points.map(p=>`<li>${esc(txt(p))}</li>`).join('')}</ul>`:''}${txt(x.desc)?`<p>${esc(txt(x.desc))}</p>`:''}</div></article>`).join('');
+    const education=(D.education||[]).map(x=>`<article class="education-card reveal"><div class="date-block"><b>${esc(txt(x.period))}</b></div><div class="entry"><h3>${esc(txt(x.title))}</h3><div class="role">${esc(txt(x.org))}</div>${txt(x.desc)?`<p>${esc(txt(x.desc))}</p>`:''}</div></article>`).join('');
+    const skills=(D.skills||[]).map(x=>`<span class="skill-chip">${esc(txt(x))}</span>`).join('');
+    const languages=(D.languages||[]).map(x=>`<div class="language-row"><strong>${esc(txt(x.name))}</strong><span>${esc(txt(x.level))}</span></div>`).join('');
+    const contacts=[[D.email,'mail','Email',`mailto:${D.email}`],[D.phone,'phone','Phone',`tel:${D.phone}`],[D.linkedin,'linkedin','LinkedIn',`https://${String(D.linkedin||'').replace(/^https?:\/\//,'')}`]].filter(x=>x[0]);
+    $('#app').innerHTML=`
+      <section class="hero" id="home"><div class="wrap hero-inner"><div class="hero-copy"><p class="eyebrow">${c.eyebrow}</p><h1>${esc(txt(D.name))}</h1><p class="hero-title">${esc(txt(D.title))}</p><p class="hero-summary">${esc(intro)}</p><div class="hero-meta"><span>${icon('pin')} ${esc(txt(D.location))}</span></div><div class="hero-actions"><a class="btn btn-gold" href="${esc(D.cv||'cv.pdf')}" download>${icon('download')} ${c.download}</a><a class="btn btn-outline" href="#contact">${icon('mail')} ${c.contactBtn}</a></div></div><div class="portrait-wrap"><img class="portrait" src="${esc(D.photo||'profile.jpg')}" alt="${esc(txt(D.name))}"></div></div></section>
+      <section class="section" id="about"><div class="wrap"><div class="section-head"><div><p class="section-kicker">${c.aboutKicker}</p><h2 class="section-title">${c.about}</h2></div></div><div class="about-grid"><aside class="about-aside"><strong>${c.aboutAside}</strong><span>${c.aboutTag}</span></aside><div class="about-copy">${paragraphs.map((p,i)=>`<p${i===0?' class="lead-copy"':''}>${esc(p)}</p>`).join('')}</div></div></div></section>
+      <section class="section" id="experience"><div class="wrap"><div class="section-head"><div><p class="section-kicker">${c.expKicker}</p><h2 class="section-title">${c.exp}</h2></div></div><div class="timeline">${experience}</div></div></section>
+      <section class="section" id="education"><div class="wrap"><div class="section-head"><div><p class="section-kicker">${c.eduKicker}</p><h2 class="section-title">${c.edu}</h2></div></div><div class="education-grid">${education}</div></div></section>
+      <section class="section" id="skills"><div class="wrap"><div class="section-head"><div><p class="section-kicker">${c.skillsKicker}</p><h2 class="section-title">${c.skills}</h2></div></div><div class="skills-layout"><div class="skill-panel"><h3 class="panel-title">${lang==='ar'?'المهارات الأساسية':'Core Skills'}</h3><div class="skill-list">${skills}</div></div><div class="language-panel"><h3 class="panel-title">${lang==='ar'?'اللغات':'Languages'}</h3>${languages}</div></div></div></section>
+      <section class="section contact-section" id="contact"><div class="wrap"><div class="section-head"><div><p class="section-kicker">${c.contactKicker}</p><h2 class="section-title">${c.contact}</h2></div><p class="section-intro">${lang==='ar'?'يسعدني التواصل بشأن الفرص المهنية والتعاون في مجالات المحاسبة والمالية.':'I welcome conversations about professional opportunities and collaboration in accounting and finance.'}</p></div><div class="contact-grid">${contacts.map(x=>`<a class="contact-card" href="${esc(x[3])}" ${x[1]==='linkedin'?'target="_blank" rel="noopener"':''}><span class="contact-icon">${icon(x[1])}</span><span><small>${x[2]}</small><strong dir="ltr">${esc(x[0])}</strong></span></a>`).join('')}</div><p class="refs">${c.refs}</p></div></section>`;
+    $('#ft').textContent=`© ${new Date().getFullYear()} ${txt(D.name)}`;observe();
+  }
+  let observer;function observe(){if(observer)observer.disconnect();const nodes=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){nodes.forEach(n=>n.classList.add('visible'));return}observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});nodes.forEach(n=>observer.observe(n));}
+  $('#lg').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('lg',lang)}catch(e){}render()});
+  $('#th').addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('th',next)}catch(e){}});
+  $('#menu').addEventListener('click',()=>$('#nav').classList.toggle('open'));$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#nav').classList.remove('open')});
+  render();
+})();
