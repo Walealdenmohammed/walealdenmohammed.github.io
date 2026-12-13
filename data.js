@@ -8,7 +8,7 @@ window.SITE_DATA = {
   "photo": "profile.jpg",
   "cv": "cv.pdf",
   "summary": [
-    {"ar": "متخصص في المحاسبة والمالية | المحاسبة وأنظمة تخطيط الموارد (ERP)", "en": "Accounting & Finance Professional | Accounting & ERP Systems"},
+    {"ar": "متخصص في المحاسبة والتمويل | المحاسبة وأنظمة تخطيط الموارد (ERP)", "en": "Accounting & Finance Professional | Accounting & ERP Systems"},
     {"ar": "متخصص في المحاسبة والمالية، حاصل على بكالوريوس في المحاسبة والتمويل، ولدي خبرة عملية في المحاسبة المالية والإدارة.", "en": "I am an Accounting and Finance professional with a Bachelor’s degree in Accounting and Finance and practical experience in financial accounting and administration."},
     {"ar": "تشمل خبرتي القيود المحاسبية اليومية، ومسك الدفاتر، والتقارير المالية، وإدارة المخزون، وتسوية البنك والنقدية، ومتابعة المبيعات والمصروفات، وإعداد التقارير المالية الشهرية والسنوية.", "en": "My experience includes daily accounting entries, bookkeeping, financial reporting, inventory management, bank and cash reconciliation, sales and expense tracking, and preparation of monthly and annual financial reports."},
     {"ar": "لدي تدريب عملي على Microsoft Excel المتقدم وQuickBooks وPeachtree Accounting، مع معرفة بالأنظمة المحاسبية المحوسبة وأنظمة ERP.", "en": "I have practical training in Advanced Microsoft Excel, QuickBooks, and Peachtree Accounting, along with knowledge of computerized accounting and ERP systems."},
