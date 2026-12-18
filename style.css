@@ -8,3 +8,16 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .admin-body #pane label{font-weight:700}.admin-body #pane input[type="file"]{max-width:100%;padding:8px}.admin-body #pane button{font:inherit;border:1px solid var(--line);border-radius:8px;padding:7px 12px;background:var(--bg);color:var(--ink);cursor:pointer}.admin-body #pane button:hover{border-color:var(--gold)}.admin-body #tabs button{font:inherit}.admin-body #tabs button.on{background:var(--navy);color:white;border-color:var(--navy)}
 
+
+/* Motion system: one easing + duration scale for the whole site */
+:root{--ease:cubic-bezier(.22,.61,.36,1);--ease-soft:cubic-bezier(.16,1,.3,1);--dur-1:.15s;--dur-2:.3s;--dur-3:.45s}
+/* theme cross-over: every themed surface, text and border fades between light and dark */
+body,.site-header,.hero,.contact-section,.footer,.brand-mark,.about-aside,.about-copy,.experience-card,.education-card,.skill-panel,.language-panel,.skill-chip,.contact-card,.main-nav,.main-nav a,.section-title,.section-kicker,.section-intro,.entry h3,.entry .role,.entry p,.entry ul,.date-block,.date-block b,.language-row,.contact-card strong,.contact-card small,.refs,.back-top{transition:background-color var(--dur-3) var(--ease),color var(--dur-3) var(--ease),border-color var(--dur-3) var(--ease),box-shadow var(--dur-3) var(--ease)}
+/* cards lift and settle on the same curve */
+.experience-card,.education-card,.about-copy,.skill-panel,.language-panel{transition:transform var(--dur-2) var(--ease),background-color var(--dur-3) var(--ease),border-color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease)}
+.experience-card:hover,.education-card:hover{transform:translateY(-3px)}
+/* buttons and links: quick press, soft colour change */
+a,button,.btn,.icon-btn,.lang-btn,.menu-btn,.main-nav a,.contact-card,.back-top,.skill-chip{transition:transform var(--dur-1) var(--ease),background-color var(--dur-2) var(--ease),border-color var(--dur-2) var(--ease),color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease),opacity var(--dur-2) var(--ease)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* the moon/sun swap stays instant */
+.theme-btn .theme-ico{transition:none}
