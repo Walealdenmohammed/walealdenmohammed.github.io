@@ -25,29 +25,25 @@ window.SITE_DATA = {
      "title": {"ar": "نماذج Excel", "en": "Excel Models"},
      "desc": {"ar": "بناء نماذج Excel للموازنات والتقارير وتسوية الحسابات، بمعادلات تلقائية تقلل الإدخال اليدوي والأخطاء.", "en": "Excel models for budgets, reports and account reconciliations, with formulas that cut manual entry and errors."}}
   ],
-  "work": [
-    {"img": "assets/randex/overview.jpg", "wide": true,
-     "tag": {"ar": "نظرة عامة", "en": "OVERVIEW"},
-     "title": {"ar": "راندكس — نظام كاشير وإدارة تجارية متكامل", "en": "Randex — an all-in-one POS and retail management system"},
-     "alt": {"ar": "واجهة نظام راندكس على الكمبيوتر والجوال", "en": "The Randex system on desktop and mobile"},
-     "desc": {"ar": "نظام واحد يغطي البيع والمخزون والتقارير والخزينة، ويعمل على الكمبيوتر والجوال.", "en": "One system covering sales, stock, reports and cash, on desktop and mobile."}},
-    {"img": "assets/randex/pos.jpg",
-     "tag": {"ar": "نقطة البيع", "en": "POINT OF SALE"},
-     "title": {"ar": "شاشة الكاشير", "en": "The cashier screen"},
-     "alt": {"ar": "شاشة نقطة البيع: الأصناف والسلة والخصم والضريبة وإتمام البيع", "en": "Point-of-sale screen: items, cart, discount and VAT, and completing the sale"},
-     "desc": {"ar": "بحث عن الصنف، سلة بيع، خصم وضريبة، ثم إتمام البيع وطباعة الفاتورة.", "en": "Item search, cart, discount and VAT, then complete the sale and print the invoice."}},
-    {"img": "assets/randex/inventory.jpg",
-     "tag": {"ar": "المخزون", "en": "INVENTORY"},
-     "title": {"ar": "المنتجات والمخزون", "en": "Products & stock"},
-     "alt": {"ar": "شاشة إدارة المنتجات والمخزون: الأصناف والكميات والأسعار وحالة التوفر", "en": "Products and stock screen: items, quantities, prices and availability"},
-     "desc": {"ar": "أصناف وأسعار وكميات، وتنبيه عند نقص المخزون، وسجل لكل حركة على الصنف.", "en": "Items, prices and quantities, low-stock alerts, and a record of every stock movement."}},
-    {"img": "assets/randex/reports.jpg",
-     "tag": {"ar": "التقارير", "en": "REPORTS"},
-     "title": {"ar": "التقارير والتحليلات", "en": "Reports & analysis"},
-     "alt": {"ar": "شاشة التقارير: تقرير شامل وتقارير المبيعات والمشتريات والمخزون", "en": "Reports screen: a summary report plus sales, purchasing and stock reports"},
-     "desc": {"ar": "مبيعات ومشتريات ومصروفات وأرباح، مع تقرير شامل قابل للطباعة لأي فترة.", "en": "Sales, purchases, expenses and profit, with a printable summary report for any period."}}
-  ],
-  "skills": [
+  "work": {
+ "title": {"ar": "نظام كاشير وإدارة مخزون", "en": "A POS and stock management system"},
+ "desc": {"ar": "نظام واحد يربط نقطة البيع بالمخزون والفواتير والتقارير، ويتابع صاحب النشاط مبيعاته ومخزونه من مكان واحد، على الكمبيوتر والجوال.", "en": "One system that ties the point of sale to stock, invoices and reports, so a business can follow its sales and inventory from one place, on desktop and mobile."},
+ "slides": [
+ {"img": "assets/randex/pos.jpg",
+ "tag": {"ar": "نقطة البيع", "en": "POINT OF SALE"},
+ "alt": {"ar": "شاشة نقطة البيع: الأصناف والسلة والخصم والضريبة وإتمام البيع", "en": "Point-of-sale screen: items, cart, discount and VAT, and completing the sale"},
+ "desc": {"ar": "بحث عن الصنف، سلة بيع، خصم وضريبة، ثم إتمام البيع وطباعة الفاتورة.", "en": "Item search, cart, discount and VAT, then complete the sale and print the invoice."}},
+ {"img": "assets/randex/inventory.jpg",
+ "tag": {"ar": "المخزون", "en": "INVENTORY"},
+ "alt": {"ar": "شاشة إدارة المنتجات والمخزون: الأصناف والكميات والأسعار وحالة التوفر", "en": "Products and stock screen: items, quantities, prices and availability"},
+ "desc": {"ar": "أصناف وأسعار وكميات، مع تنبيه عند نقص المخزون.", "en": "Items, prices and quantities, with low-stock alerts."}},
+ {"img": "assets/randex/reports.jpg",
+ "tag": {"ar": "التقارير", "en": "REPORTS"},
+ "alt": {"ar": "شاشة التقارير: تقرير شامل وتقارير المبيعات والمشتريات والمخزون", "en": "Reports screen: a summary report plus sales, purchasing and stock reports"},
+ "desc": {"ar": "مبيعات ومشتريات ومصروفات وأرباح، وتقرير شامل لأي فترة.", "en": "Sales, purchases, expenses and profit, with a summary report for any period."}}
+ ]
+ },
+ "skills": [
     {"ar": "المحاسبة", "en": "Accounting"}, {"ar": "التقارير المالية", "en": "Financial Reporting"}, {"ar": "مسك الدفاتر", "en": "Bookkeeping"},
     {"ar": "Excel المتقدم", "en": "Advanced Excel"}, {"ar": "QuickBooks", "en": "QuickBooks"}, {"ar": "Peachtree", "en": "Peachtree"},
     {"ar": "أنظمة ERP", "en": "ERP Systems"}, {"ar": "إدارة المخزون", "en": "Inventory Management"}, {"ar": "تحليل البيانات المالية", "en": "Financial Data Analysis"},
