@@ -9,12 +9,21 @@
 .admin-body #pane label{font-weight:700}.admin-body #pane input[type="file"]{max-width:100%;padding:8px}.admin-body #pane button{font:inherit;border:1px solid var(--line);border-radius:8px;padding:7px 12px;background:var(--bg);color:var(--ink);cursor:pointer}.admin-body #pane button:hover{border-color:var(--gold)}.admin-body #tabs button{font:inherit}.admin-body #tabs button.on{background:var(--navy);color:white;border-color:var(--navy)}
 
 
+/* Services cards */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.service-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.service-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:var(--shadow)}
+.service-icon{width:44px;height:44px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);border-radius:12px;margin-bottom:16px}
+.service-icon svg{width:24px;height:24px;display:block}
+.service-card h3{margin:0 0 8px;font-size:18px;line-height:1.45}
+.service-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.7}
+
 /* Motion system: one easing + duration scale for the whole site */
 :root{--ease:cubic-bezier(.22,.61,.36,1);--ease-soft:cubic-bezier(.16,1,.3,1);--dur-1:.15s;--dur-2:.3s;--dur-3:.45s}
 /* theme cross-over: every themed surface, text and border fades between light and dark */
-body,.site-header,.hero,.contact-section,.footer,.brand-mark,.about-aside,.about-copy,.experience-card,.education-card,.skill-panel,.language-panel,.skill-chip,.contact-card,.main-nav,.main-nav a,.section-title,.section-kicker,.section-intro,.entry h3,.entry .role,.entry p,.entry ul,.date-block,.date-block b,.language-row,.contact-card strong,.contact-card small,.refs,.back-top{transition:background-color var(--dur-3) var(--ease),color var(--dur-3) var(--ease),border-color var(--dur-3) var(--ease),box-shadow var(--dur-3) var(--ease)}
+body,.site-header,.hero,.contact-section,.footer,.brand-mark,.about-aside,.about-copy,.experience-card,.education-card,.service-card,.service-card h3,.service-card p,.service-icon,.skill-panel,.language-panel,.skill-chip,.contact-card,.main-nav,.main-nav a,.section-title,.section-kicker,.section-intro,.entry h3,.entry .role,.entry p,.entry ul,.date-block,.date-block b,.language-row,.contact-card strong,.contact-card small,.refs,.back-top{transition:background-color var(--dur-3) var(--ease),color var(--dur-3) var(--ease),border-color var(--dur-3) var(--ease),box-shadow var(--dur-3) var(--ease)}
 /* cards lift and settle on the same curve */
-.experience-card,.education-card,.about-copy,.skill-panel,.language-panel{transition:transform var(--dur-2) var(--ease),background-color var(--dur-3) var(--ease),border-color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease)}
+.experience-card,.education-card,.service-card,.about-copy,.skill-panel,.language-panel{transition:transform var(--dur-2) var(--ease),background-color var(--dur-3) var(--ease),border-color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease)}
 .experience-card:hover,.education-card:hover{transform:translateY(-3px)}
 /* buttons and links: quick press, soft colour change */
 a,button,.btn,.icon-btn,.lang-btn,.menu-btn,.main-nav a,.contact-card,.back-top,.skill-chip{transition:transform var(--dur-1) var(--ease),background-color var(--dur-2) var(--ease),border-color var(--dur-2) var(--ease),color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease),opacity var(--dur-2) var(--ease)}

@@ -14,6 +14,17 @@ window.SITE_DATA = {
     {"ar": "لدي تدريب عملي على Microsoft Excel المتقدم وQuickBooks وPeachtree Accounting، مع معرفة بالأنظمة المحاسبية المحوسبة وأنظمة ERP.", "en": "I have practical training in Advanced Microsoft Excel, QuickBooks, and Peachtree Accounting, along with knowledge of computerized accounting and ERP systems."},
     {"ar": "أسعى إلى تطوير مهاراتي في المحاسبة والتحليل المالي، وتحسين العمليات التجارية عبر التقنية، وبناء مسيرة مهنية في المحاسبة والتقارير المالية وأنظمة ERP.", "en": "I am passionate about developing my accounting and financial analysis skills, improving business processes through technology, and building a career in Accounting, Financial Reporting, and ERP Systems."}
   ],
+  "services": [
+    {"icon": "pos",
+     "title": {"ar": "تصميم أنظمة الكاشيرات", "en": "Cashier & POS Systems"},
+     "desc": {"ar": "تصميم نظام كاشير يربط عمليات البيع بالمخزون والفواتير، ويصدر تقارير يومية جاهزة للمراجعة.", "en": "Point-of-sale systems that tie sales to inventory and invoices, with daily reports ready for review."}},
+    {"icon": "erp",
+     "title": {"ar": "أنظمة ERP", "en": "ERP Systems"},
+     "desc": {"ar": "تهيئة أنظمة ERP للمحاسبة والمخزون والمبيعات، وتدريب الفريق على استخدامها في عمله اليومي.", "en": "ERP setup for accounting, inventory and sales, plus hands-on training for the team."}},
+    {"icon": "excel",
+     "title": {"ar": "نماذج Excel", "en": "Excel Models"},
+     "desc": {"ar": "بناء نماذج Excel للموازنات والتقارير وتسوية الحسابات، بمعادلات تلقائية تقلل الإدخال اليدوي والأخطاء.", "en": "Excel models for budgets, reports and account reconciliations, with formulas that cut manual entry and errors."}}
+  ],
   "skills": [
     {"ar": "المحاسبة", "en": "Accounting"}, {"ar": "التقارير المالية", "en": "Financial Reporting"}, {"ar": "مسك الدفاتر", "en": "Bookkeeping"},
     {"ar": "Excel المتقدم", "en": "Advanced Excel"}, {"ar": "QuickBooks", "en": "QuickBooks"}, {"ar": "Peachtree", "en": "Peachtree"},
